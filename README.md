@@ -11,6 +11,7 @@
 3. **一篇关于“感受不是语言”的哲学笔记**：疼和痒先于语言；为什么信号会伴随主观体验，是困难问题，不是新理论。
 4. **从双模型主副脑延伸到 ASI 的架构笔记**：世界模型 + 自我模型 + 价值模型三模型合一，加功能疼觉模块、功能决策模块，以及“趋近 ASI 的可验证递归改进”。
 5. **可检验的 ASI 工程路线**：把每个环节写成假设、实验、指标和判据，先做 MVP 沙箱实验。
+6. **模块验收协议与实验记录模板**：每个模块用一张答辩卡回答一个可判对错的问题。
 
 ## 已有工作（prior art）
 
@@ -31,6 +32,8 @@
 - [`03-feeling-signal-language.md`](./03-feeling-signal-language.md)：关于疼、痒、信号和感受的哲学笔记。
 - [`04-asi-architecture.md`](./04-asi-architecture.md)：三模型合一 + 功能疼觉层 + 碳基/硅基限制 + 当前研究现状。
 - [`05-asi-engineering-roadmap.md`](./05-asi-engineering-roadmap.md)：可检验的 ASI 工程路线、指标、判据和 MVP 实验。
+- [`06-module-verification-protocol.md`](./06-module-verification-protocol.md)：模块答辩卡、问题库、实验设计和反模式。
+- [`templates/experiment-record.md`](./templates/experiment-record.md)：实验记录模板。
 
 ## 边界
 
@@ -38,6 +41,7 @@
 - 不声称这台机器上的性能、兼容性或 AI 漫剧能力已经验证。
 - 不声称“感受”笔记提出了新的意识理论，也不声称当前 AI 有主观体验。
 - 不把“功能疼觉”当成现象意识的证据。
+- 不把模块自述当成模块有效的证据。
 
 ## License
 
