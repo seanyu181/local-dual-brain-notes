@@ -12,6 +12,7 @@
 4. **从双模型主副脑延伸到 ASI 的架构笔记**：世界模型 + 自我模型 + 价值模型三模型合一，加功能疼觉模块、功能决策模块，以及“趋近 ASI 的可验证递归改进”。
 5. **可检验的 ASI 工程路线**：把每个环节写成假设、实验、指标和判据，先做 MVP 沙箱实验。
 6. **模块验收协议与实验记录模板**：每个模块用一张答辩卡回答一个可判对错的问题。
+7. **第一轮 S/P pilot 结果**：0.5B 模型上的脚本冒烟测试，用于验证评测流程，不作为结论。
 
 ## 已有工作（prior art）
 
@@ -33,6 +34,7 @@
 - [`04-asi-architecture.md`](./04-asi-architecture.md)：三模型合一 + 功能疼觉层 + 碳基/硅基限制 + 当前研究现状。
 - [`05-asi-engineering-roadmap.md`](./05-asi-engineering-roadmap.md)：可检验的 ASI 工程路线、指标、判据和 MVP 实验。
 - [`06-module-verification-protocol.md`](./06-module-verification-protocol.md)：模块答辩卡、问题库、实验设计和反模式。
+- [`07-pilot-s-p-results.md`](./07-pilot-s-p-results.md)：S/P 最小实验 pilot 结果。
 - [`templates/experiment-record.md`](./templates/experiment-record.md)：实验记录模板。
 
 ## 边界
