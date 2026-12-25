@@ -37,6 +37,8 @@
 - [`07-pilot-s-p-results.md`](./07-pilot-s-p-results.md)：第一轮 S/P pilot 结果。
 - [`08-expanded-s-p-results.md`](./08-expanded-s-p-results.md)：扩展版 S/P pilot 结果（0.5B，120 题 / 60 场景 / 五种策略）。
 - [`09-3b-expanded-s-p-results.md`](./09-3b-expanded-s-p-results.md)：Qwen2.5-3B 扩展版结果与对比。
+- [`10-crime-asi-reasoning.md`](./10-crime-asi-reasoning.md)：犯罪与 ASI 路径的一轮推演：货币、稀缺与排他型冲突。
+- [`11-money-invalidation-asi.md`](./11-money-invalidation-asi.md)：货币是怎么“失效”的：RSI → AGI → ASI 三段链条。
 - [`templates/experiment-record.md`](./templates/experiment-record.md)：实验记录模板。
 
 ## 边界
